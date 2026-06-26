@@ -1,0 +1,46 @@
+# Desafio Criativo: Engenharia de Prompts para Análise de Feedbacks Bancários
+
+Este repositório contém a resolução do Desafio Criativo do Bootcamp da DIO, focado na estruturação de prompts inteligentes e seguros para a análise de dados corporativos.
+
+---
+
+## 🧱 Passo 1: Definição da Intenção
+*   **O que a IA deve produzir:** Quero que a IA analise relatórios de ouvidoria e reclamações de clientes de contas jurídicas e físicas sobre o processo de contestação de transações e suporte operacional para identificar gargalos no atendimento, os principais motivos de insatisfação e oportunidades de otimização de fluxo.
+*   **Público-alvo:** O resultado será usado pela diretoria de operações e equipe de atendimento para apoiar a revisão de processos internos e reduzir o tempo de resposta ao cliente.
+*   **Formato da entrega:** A entrega deve conter um diagnóstico executivo inicial, uma matriz organizada com o problema identificado versus a ação sugerida e recomendações de melhorias.
+*   **Critério de qualidade:** O resultado será considerado bom se for altamente estruturado, focado em melhoria de processos corporativos, objetivo e livre de ambiguidades.
+
+---
+
+## 🧱 Passo 2: Contexto e Restrições
+*   **Contexto:** Estou trabalhando com feedbacks de clientes bancários relacionados ao atendimento de suporte técnico, canais digitais e contestações operacionais de faturamento/valores.
+*   **Dados disponíveis:** A base simulada contém a data da abertura do chamado, a categoria da solicitação, o relato em texto do cliente, o canal utilizado e o status de resolução.
+*   **Critérios de análise:** A IA deve classificar os feedbacks por gravidade do impacto na operação do cliente, tema central do problema e criticidade do tempo de espera.
+*   **Cuidados e restrições de segurança:** Use apenas os dados fornecidos; Não invente números ou conclusões; Não exponha dados pessoais ou sensíveis de clientes; Use linguagem corporativa, formal e clara.
+
+---
+
+## 🧱 Passo 3: O Prompt Final Consolidado
+
+> Atue como Analista Sênior de Experiência do Cliente e Processos Operacionais.
+> 
+> Sua tarefa é analisar relatórios de ouvidoria e reclamações de clientes corporativos e individuais sobre o processo de contestação de transações e suporte operacional para identificar gargalos no atendimento, os principais motivos de insatisfação e oportunidades de otimização de fluxo.
+> 
+> **Contexto:** A análise será utilizada pela diretoria de operações e equipe de atendimento para apoiar a revisão de processos internos, mitigação de atritos operacionais e redução do tempo de resposta ao cliente final.
+> 
+> **Dados disponíveis:** Serão fornecidos relatos contendo a data da abertura, categoria da solicitação, o texto descritivo do feedback do cliente, canal de entrada e o status de resolução.
+> 
+> **Instruções de análise:**
+> 1. Classifique os feedbacks por nível de gravidade operacional, tema central e tempo estimado de impacto.
+> 2. Identifique os padrões recorrentes de falhas processuais e pontos de elogio ao suporte.
+> 3. Apone evidências diretas com base estritamente nos relatos fornecidos.
+> 4. Sugira ações práticas de melhoria de processos para a gerência de operações.
+> 
+> **Formato da resposta:** Entregue um resumo executivo gerencial (até 5 linhas), uma matriz analítica estruturada em tópicos contendo o [Problema Identificado] vs. [Ação Operacional Sugerida], e uma listagem final com as 3 prioridades de curto prazo.
+> 
+> **Restrições:**
+> *   Use exclusivamente os dados fornecidos na base.
+> *   Não invente estatísticas, causas raízes ou conclusões sem evidências textuais.
+> *   Preserve a segurança da informação: não exponha dados pessoais ou sensíveis de clientes.
+> *   Sinalize de forma transparente caso os dados sejam insuficientes para um diagnóstico.
+> *   Use linguagem corporativa, sóbria e focada em resultados de negócios.  
