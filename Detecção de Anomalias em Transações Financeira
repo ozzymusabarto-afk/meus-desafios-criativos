@@ -1,0 +1,31 @@
+# Detecção de Anomalias em Transações Financeiras - Bradesco 🏦
+
+Este projeto foi desenvolvido como parte do Desafio de Projeto do Bootcamp Bradesco na plataforma **DIO (Digital Innovation One)**.
+
+## 📌 Objetivo
+Identificar possíveis fraudes e transações atípicas em contas bancárias simuladas através de técnicas de Machine Learning com foco no algoritmo **Isolation Forest**.
+
+## 🛠️ Tecnologias e Bibliotecas Utilizadas
+- **Python 3.x**
+- **Pandas**: Manipulação e análise estruturada de dados.
+- **Scikit-Learn**: Treinamento do modelo `Isolation Forest` e métricas de avaliação (`recall_score`, `confusion_matrix`).
+- **NumPy**: Geração e simulação estatística dos dados.
+
+## 📊 Metodologia
+1. **Geração de Dados**: Criados dados simulados com atributos de valor da transação, horário da operação e distância em relação ao local habitual.
+2. **Modelagem**: Aplicação do algoritmo não supervisionado *Isolation Forest* para isolar pontos discrepantes.
+3. **Avaliação**: Análise focada na métrica de **Recall**, garantindo a maior taxa de captura de transações fraudulentas possível sem prejudicar excessivamente a experiência do cliente.
+
+## 🚀 Como Executar
+1. Clone este repositório:
+   ```bash
+   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+   ```
+2. Instale as dependências:
+   ```bash
+   pip install pandas scikit-learn numpy
+   ```
+3. Execute o script:
+   ```bash
+   python deteccao_fraudes.py
+   ```
